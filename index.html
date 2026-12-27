@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Без Барьеров — бюро доступных путешествий</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>+7 (495) 120-45-90 · ежедневно 9:00–21:00 МСК</span>
+    <a href="#" class="video-link">Видеозвонок с переводчиком РЖЯ</a>
+  </div>
+</div>
+
+<header class="main">
+  <div class="container header-inner">
+    <a href="#home" class="logo" data-route="home">
+      Без Барьеров
+      <small>бюро доступных путешествий</small>
+    </a>
+    <nav class="main-nav">
+      <a href="#catalog" data-route="catalog">Направления</a>
+      <a href="#how" data-route="how">Как это работает</a>
+      <a href="#hotels" data-route="hotels">Проверка отелей</a>
+      <a href="#faq" data-route="faq">Вопросы</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="openRequests">
+        Мои заявки <span class="badge" id="requestsBadge">0</span>
+      </button>
+      <button class="btn btn-primary" id="openTour">Подобрать тур</button>
+    </div>
+  </div>
+</header>
+
+<!-- ГЛАВНАЯ -->
+<main id="page-home" class="page active">
+  <section class="hero">
+    <div class="container">
+      <div class="eyebrow">Проверяем отели, транспорт и маршруты лично</div>
+      <h1>Путешествия, в которых всё продумано заранее</h1>
+      <p class="sub">Подбираем поездки по России для людей на кресле-коляске, незрячих и слабовидящих,
+        слабослышащих путешественников и тех, кому нужен спокойный ритм без лишнего шума.</p>
+      <div class="hero-features">
+        <span>Пандусы и подъёмники</span>
+        <span>Тактильные макеты и аудиогиды</span>
+        <span>Переводчик РЖЯ</span>
+        <span>Малые группы до 8 человек</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="search-panel">
+      <div class="field">
+        <label>Куда поедем</label>
+        <select>
+          <option>Любое направление</option>
+          <option>Карелия</option>
+          <option>Сочи</option>
+          <option>Санкт-Петербург</option>
+          <option>Чуйский тракт</option>
+          <option>Суздаль</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Что важно учесть</label>
+        <select>
+          <option>Любые потребности</option>
+          <option>Кресло-коляска</option>
+          <option>Зрение / тактильно</option>
+          <option>Слух / РЖЯ</option>
+          <option>Тихий формат</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Длительность</label>
+        <select>
+          <option>Любая</option>
+          <option>3–4 дня</option>
+          <option>5–7 дней</option>
+          <option>8+ дней</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" data-route="catalog">Показать маршруты</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>24</b><span>направления проверены в 2025–2026</span></div>
+      <div class="stat"><b>100%</b><span>отелей с доступным номером</span></div>
+      <div class="stat"><b>0 ₽</b><span>за подбор и консультацию</span></div>
+      <div class="stat"><b>РЖЯ</b><span>переводчик на видеосвязи 24/7</span></div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Каталог направлений</div>
+          <h2>Маршруты с честным описанием доступности</h2>
+        </div>
+        <a href="#catalog" class="btn btn-ghost" data-route="catalog">Все направления →</a>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-img"><img src="images/Ладожские_шхеры_без_спешки.jpg" alt="Ладожские шхеры без спешки"></div>
+          <div class="card-body">
+            <div class="card-loc">Карелия</div>
+            <h3>Ладожские шхеры без спешки</h3>
+            <p>Катер с откидным трапом, ровные настилы, тихие вечера и группа до 8 чел.</p>
+            <div class="tags"><span class="tag">Коляска</span><span class="tag">Слух</span><span class="tag">Тихий ритм</span></div>
+            <div class="card-foot">
+              <span class="price">27 400 ₽</span>
+              <button class="btn btn-primary" data-trip="karelia">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="images/Тихая_Ривьера_и_пляжи.jpg" alt="Тихая Ривьера и доступные пляжи"></div>
+          <div class="card-body">
+            <div class="card-loc">Сочи</div>
+            <h3>Тихая Ривьера и доступные пляжи</h3>
+            <p>Пляжные кресла-амфибии, лифт к набережной, аудиогид по парку.</p>
+            <div class="tags"><span class="tag">Коляска</span><span class="tag">Зрение</span><span class="tag">Слух</span></div>
+            <div class="card-foot">
+              <span class="price">31 800 ₽</span>
+              <button class="btn btn-primary" data-trip="sochi">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="images/Петербург_без_лестниц.jpg" alt="Петербург без лестниц и очередей"></div>
+          <div class="card-body">
+            <div class="card-loc">Санкт-Петербург</div>
+            <h3>Петербург без лестниц и очередей</h3>
+            <p>Вход в Эрмитаж со двора, тактильные макеты и низкопольный транспорт.</p>
+            <div class="tags"><span class="tag">Коляска</span><span class="tag">Зрение</span></div>
+            <div class="card-foot">
+              <span class="price">29 500 ₽</span>
+              <button class="btn btn-primary" data-trip="spb">Подробнее</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- КАТАЛОГ -->
+<main id="page-catalog" class="page">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Каталог направлений</div>
+          <h2>Маршруты с честным описанием доступности</h2>
+        </div>
+        <button class="btn btn-ghost" data-route="home">← На главную</button>
+      </div>
+
+      <div class="filters" id="catalogFilters" style="margin-bottom:26px">
+        <button class="chip active" data-filter="all">Все направления</button>
+        <button class="chip" data-filter="wheelchair">Кресло-коляска</button>
+        <button class="chip" data-filter="vision">Зрение / тактильно</button>
+        <button class="chip" data-filter="hearing">Слух / РЖЯ</button>
+        <button class="chip" data-filter="quiet">Тихий формат</button>
+      </div>
+
+      <div class="cards" id="catalogCards">
+        <article class="card">
+          <div class="card-img"><img src="images/Ладожские_шхеры_без_спешки.jpg" alt="Ладожские шхеры без спешки"></div>
+          <div class="card-body">
+            <div class="card-loc">Карелия</div>
+            <h3>Ладожские шхеры без спешки</h3>
+            <p>Катер с откидным трапом, ровные настилы, тихие вечера и группа до 8 чел.</p>
+            <div class="tags"><span class="tag">Коляска</span><span class="tag">Слух</span><span class="tag">Тихий ритм</span></div>
+            <div class="card-foot">
+              <span class="price">27 400 ₽</span>
+              <button class="btn btn-primary" data-trip="karelia">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="images/Тихая_Ривьера_и_пляжи.jpg" alt="Тихая Ривьера и доступные пляжи"></div>
+          <div class="card-body">
+            <div class="card-loc">Сочи</div>
+            <h3>Тихая Ривьера и доступные пляжи</h3>
+            <p>Пляжные кресла-амфибии, лифт к набережной, аудиогид по парку.</p>
+            <div class="tags"><span class="tag">Коляска</span><span class="tag">Зрение</span><span class="tag">Слух</span></div>
+            <div class="card-foot">
+              <span class="price">31 800 ₽</span>
+              <button class="btn btn-primary" data-trip="sochi">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="images/Петербург_без_лестниц.jpg" alt="Петербург без лестниц и очередей"></div>
+          <div class="card-body">
+            <div class="card-loc">Санкт-Петербург</div>
+            <h3>Петербург без лестниц и очередей</h3>
+            <p>Вход в Эрмитаж со двора, тактильные макеты и низкопольный транспорт.</p>
+            <div class="tags"><span class="tag">Коляска</span><span class="tag">Зрение</span></div>
+            <div class="card-foot">
+              <span class="price">29 500 ₽</span>
+              <button class="btn btn-primary" data-trip="spb">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="images/Чуйский_тракт.jpg" alt="Чуйский тракт в спокойном ритме"></div>
+          <div class="card-body">
+            <div class="card-loc">Алтай</div>
+            <h3>Чуйский тракт в спокойном ритме</h3>
+            <p>Аудиоописания панорам, стоянки с твёрдым покрытием, плавный набор высоты.</p>
+            <div class="tags"><span class="tag">Зрение</span><span class="tag">Тихий ритм</span></div>
+            <div class="card-foot">
+              <span class="price">44 000 ₽</span>
+              <button class="btn btn-primary" data-trip="chuy">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="images/Тихие_улицы.jpg" alt="Тихие улицы и музеи с петлёй"></div>
+          <div class="card-body">
+            <div class="card-loc">Суздаль</div>
+            <h3>Тихие улицы и музеи с петлёй</h3>
+            <p>Ровные тротуары Суздаля, индукционные петли в музеях, короткие переезды.</p>
+            <div class="tags"><span class="tag">Слух</span><span class="tag">Тихий ритм</span></div>
+            <div class="card-foot">
+              <span class="price">18 900 ₽</span>
+              <button class="btn btn-primary" data-trip="suzdal">Подробнее</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="images/Музеи_парки_и_жестовой_перевод.jpg" alt="Музеи, парки и жестовый перевод"></div>
+          <div class="card-body">
+            <div class="card-loc">Россия</div>
+            <h3>Музеи, парки и жестовый перевод</h3>
+            <p>Тактильные экспозиции, РЖЯ по записи, без длинных переходов и пересадок.</p>
+            <div class="tags"><span class="tag">Зрение</span><span class="tag">Слух</span></div>
+            <div class="card-foot">
+              <span class="price">14 500 ₽</span>
+              <button class="btn btn-primary" data-trip="museums">Подробнее</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- КАК ЭТО РАБОТАЕТ -->
+<main id="page-how" class="page">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Как это работает</div>
+          <h2>Пять шагов до поездки без сюрпризов</h2>
+        </div>
+        <button class="btn btn-ghost" data-route="home">← На главную</button>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step__num">01</span>
+          <h3>Расскажите о потребностях</h3>
+          <p>Коляска, зрение, слух, тихий ритм, сопровождающий — всё, что важно учесть. Можно текстом, голосом или на видеозвонке с переводчиком РЖЯ.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">02</span>
+          <h3>Подбираем маршрут</h3>
+          <p>Предлагаем 2–3 варианта с честным описанием доступности: транспорт, проживание, экскурсии. Без «примерно» и «обычно».</p>
+        </div>
+        <div class="step">
+          <span class="step__num">03</span>
+          <h3>Проверяем лично</h3>
+          <p>Созваниваемся с отелем, уточняем ширину проёмов, поручни, трапы, подъёмники. Фиксируем всё в заявке до оплаты.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">04</span>
+          <h3>Бронируем и готовим</h3>
+          <p>Бронируем отель и транспорт, присылаем памятку: что взять, как добраться, к кому обратиться на месте.</p>
+        </div>
+        <div class="step">
+          <span class="step__num">05</span>
+          <h3>На связи в поездке</h3>
+          <p>Переводчик РЖЯ на видеосвязи 24/7, координатор отвечает в рабочее время. Если что-то изменилось — решаем на месте.</p>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <button class="btn btn-primary" id="openTourHow">Подобрать тур</button>
+        <button class="btn btn-ghost" data-route="catalog">Смотреть направления</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ПРОВЕРКА ОТЕЛЕЙ -->
+<main id="page-hotels" class="page">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Проверка отелей</div>
+          <h2>Что мы уточняем до бронирования</h2>
+        </div>
+        <button class="btn btn-ghost" data-route="home">← На главную</button>
+      </div>
+
+      <div class="hotel-grid">
+        <div class="hotel-card">
+          <h3>Номер и санузел</h3>
+          <ul class="checklist">
+            <li><b>Проём входной двери</b><span>Минимум 80–86 см, без высоких порогов.</span></li>
+            <li><b>Санузел</b><span>Поручни, место для разворота коляски, душевая без бортика или с трапом.</span></li>
+            <li><b>Этаж и лифт</b><span>Номер на 1 этаже или доступный лифт с шириной двери от 80 см.</span></li>
+          </ul>
+        </div>
+
+        <div class="hotel-card">
+          <h3>Территория и вход</h3>
+          <ul class="checklist">
+            <li><b>Вход в отель</b><span>Пандус или подъёмник, ровная площадка, кнопка вызова персонала.</span></li>
+            <li><b>Маршрут от парковки</b><span>Твёрдое покрытие, без ступеней и крутых подъёмов.</span></li>
+            <li><b>Завтрак</b><span>Доступ в зал, помощь персонала, спокойное время без очередей.</span></li>
+          </ul>
+        </div>
+
+        <div class="hotel-card">
+          <h3>Тишина и слух</h3>
+          <ul class="checklist">
+            <li><b>Расположение номера</b><span>Вдали от лифта, лестницы и шумных зон.</span></li>
+            <li><b>Индукционная петля</b><span>На ресепшене и в залах — уточняем наличие и исправность.</span></li>
+            <li><b>Световые оповещения</b><span>Для слабослышащих: пожарные и сервисные сигналы.</span></li>
+          </ul>
+        </div>
+
+        <div class="hotel-card">
+          <h3>Зрение и тактильность</h3>
+          <ul class="checklist">
+            <li><b>Контрастная маркировка</b><span>Ступени, двери, поручни — чтобы было видно слабовидящим.</span></li>
+            <li><b>Тактильные ориентиры</b><span>Схемы, таблички, помощь при заселении.</span></li>
+            <li><b>Аудиоописание</b><span>По запросу — описание номера и маршрутов.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note">
+        <b>Важно:</b> мы не публикуем отели, в которых не проверили хотя бы один пункт лично или по видеосвязи с администратором.
+        Если в отеле что-то меняется, мы сообщаем об этом до оплаты.
+      </div>
+
+      <div class="cta-row">
+        <button class="btn btn-primary" id="openTourHotels">Подобрать тур</button>
+        <button class="btn btn-ghost" data-route="catalog">Смотреть направления</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ВОПРОСЫ -->
+<main id="page-faq" class="page">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Вопросы</div>
+          <h2>Частые вопросы о доступных поездках</h2>
+        </div>
+        <button class="btn btn-ghost" data-route="home">← На главную</button>
+      </div>
+
+      <div class="faq" id="faqList">
+        <details class="faq-item" open>
+          <summary>Подбор и консультация правда бесплатные?</summary>
+          <p>Да. Подбор маршрута, консультация и проверка доступности — бесплатно. Вы платите только за саму поездку, если решите бронировать.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Можно ли поехать одному, без сопровождающего?</summary>
+          <p>Да, если маршрут подходит по уровню самостоятельности. В описании каждого маршрута мы честно указываем, где нужен сопровождающий, а где можно справиться самостоятельно.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Как вы проверяете отели?</summary>
+          <p>Созваниваемся с администратором, запрашиваем фото и замеры, при возможности приезжаем лично. Все параметры — проёмы, поручни, трапы, лифты — фиксируем в заявке до оплаты.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Что с переводчиком РЖЯ?</summary>
+          <p>Переводчик на видеосвязи доступен 24/7. На маршрутах с пометкой «РЖЯ» переводчик также сопровождает на экскурсиях по записи.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Насколько большие группы?</summary>
+          <p>До 8 человек. Это позволяет не торопиться, спокойно садиться в транспорт и не терять друг друга в музеях.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Можно ли изменить заявку после отправки?</summary>
+          <p>Да, пока заявка не перешла в бронирование. Напишите или позвоните — мы поправим даты, состав группы или пожелания по номеру.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Что если в поездке что-то пойдёт не так?</summary>
+          <p>Координатор на связи в рабочее время, переводчик РЖЯ — 24/7. Если что-то меняется на месте, мы предлагаем решение, а не оставляем один на один с проблемой.</p>
+        </details>
+      </div>
+
+      <div class="cta-row">
+        <button class="btn btn-primary" id="openTourFaq">Подобрать тур</button>
+        <button class="btn btn-ghost" data-route="catalog">Смотреть направления</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Без Барьеров</h4>
+        <p>Бюро адаптированных путешествий по России. Подбираем маршруты с честным описанием доступности.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p><a href="tel:+74951204590">+7 (495) 120-45-90</a></p>
+        <p>Ежедневно 9:00–21:00 МСК</p>
+        <p><a href="mailto:hello@bez-baryerov.example">hello@bez-baryerov.example</a></p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <p><a href="#catalog" data-route="catalog">Направления</a></p>
+        <p><a href="#how" data-route="how">Как это работает</a></p>
+        <p><a href="#hotels" data-route="hotels">Проверка отелей</a></p>
+        <p><a href="#faq" data-route="faq">Вопросы</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Без Барьеров. Все права защищены.</span>
+      <span>Проверка доступности — лично, до поездки.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modalTitle">Мои заявки</h3>
+      <button class="modal-close" id="closeModal">×</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
